@@ -1,0 +1,23 @@
+Running the Application:
+Start the application - Run JasperReportApplication
+
+Access H2 Console - Visit http://localhost:8080/h2-console
+
+JDBC URL: jdbc:h2:mem:testdb
+
+Username: sa
+
+Password: (leave empty)
+
+Test endpoints:
+
+Generate report: http://localhost:8080/api/reports/generate
+
+Download PDF: http://localhost:8080/api/reports/download
+
+Important Notes:
+The application.properties file should be placed in src/main/resources/
+
+Make sure the reports folder with employee_report.jrxml is in the resources directory
+
+The application will create the generated-reports folder automatically when generating the first report
